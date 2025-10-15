@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+   Info.plist
+   AssistantZ
+
+   Created by MacBook on 16/10/25.
+   Copyright (c) 2025 ___ORGANIZATIONNAME___. All rights reserved.
+-->
+<plist version="1.0">
+    <dict>
+        <key>NSMicrophoneUsageDescription</key>
+        <string>Aplikasi ini memerlukan akses mikrofon untuk mengenali suara.</string>
+        <key>NSSpeechRecognitionUsageDescription</key>
+        <string>Aplikasi ini memerlukan akses untuk speech recognition.</string>
+        <key>LSApplicationQueriesSchemes</key>
+        <array>
+            <string>mobilenotes</string>
+        </array>
+    </dict>
+</plist>

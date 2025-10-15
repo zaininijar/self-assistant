@@ -1,0 +1,617 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FA9575472EA016BC0072526E /* AssistantZApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9575462EA016BC0072526E /* AssistantZApp.swift */; };
+		FA9575492EA016BC0072526E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9575482EA016BC0072526E /* ContentView.swift */; };
+		FA95754B2EA016BD0072526E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA95754A2EA016BD0072526E /* Assets.xcassets */; };
+		FA95754F2EA016BD0072526E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA95754E2EA016BD0072526E /* Preview Assets.xcassets */; };
+		FA9575592EA016BE0072526E /* AssistantZTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9575582EA016BE0072526E /* AssistantZTests.swift */; };
+		FA9575632EA016BE0072526E /* AssistantZUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9575622EA016BE0072526E /* AssistantZUITests.swift */; };
+		FA9575652EA016BE0072526E /* AssistantZUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9575642EA016BE0072526E /* AssistantZUITestsLaunchTests.swift */; };
+		FA9575782EA01B930072526E /* FloatingWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9575772EA01B930072526E /* FloatingWindow.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FA9575552EA016BE0072526E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FA95753B2EA016BC0072526E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA9575422EA016BC0072526E;
+			remoteInfo = AssistantZ;
+		};
+		FA95755F2EA016BE0072526E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FA95753B2EA016BC0072526E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA9575422EA016BC0072526E;
+			remoteInfo = AssistantZ;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		FA9575432EA016BC0072526E /* AssistantZ.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AssistantZ.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA9575462EA016BC0072526E /* AssistantZApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantZApp.swift; sourceTree = "<group>"; };
+		FA9575482EA016BC0072526E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FA95754A2EA016BD0072526E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FA95754C2EA016BD0072526E /* AssistantZ.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AssistantZ.entitlements; sourceTree = "<group>"; };
+		FA95754E2EA016BD0072526E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		FA9575542EA016BE0072526E /* AssistantZTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AssistantZTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA9575582EA016BE0072526E /* AssistantZTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantZTests.swift; sourceTree = "<group>"; };
+		FA95755E2EA016BE0072526E /* AssistantZUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AssistantZUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA9575622EA016BE0072526E /* AssistantZUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantZUITests.swift; sourceTree = "<group>"; };
+		FA9575642EA016BE0072526E /* AssistantZUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantZUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		FA9575772EA01B930072526E /* FloatingWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingWindow.swift; sourceTree = "<group>"; };
+		FA95757D2EA025B50072526E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FA9575402EA016BC0072526E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA9575512EA016BE0072526E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA95755B2EA016BE0072526E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FA95753A2EA016BC0072526E = {
+			isa = PBXGroup;
+			children = (
+				FA9575452EA016BC0072526E /* AssistantZ */,
+				FA9575572EA016BE0072526E /* AssistantZTests */,
+				FA9575612EA016BE0072526E /* AssistantZUITests */,
+				FA9575442EA016BC0072526E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FA9575442EA016BC0072526E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FA9575432EA016BC0072526E /* AssistantZ.app */,
+				FA9575542EA016BE0072526E /* AssistantZTests.xctest */,
+				FA95755E2EA016BE0072526E /* AssistantZUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FA9575452EA016BC0072526E /* AssistantZ */ = {
+			isa = PBXGroup;
+			children = (
+				FA9575462EA016BC0072526E /* AssistantZApp.swift */,
+				FA9575482EA016BC0072526E /* ContentView.swift */,
+				FA95754A2EA016BD0072526E /* Assets.xcassets */,
+				FA95754C2EA016BD0072526E /* AssistantZ.entitlements */,
+				FA95754D2EA016BD0072526E /* Preview Content */,
+				FA9575772EA01B930072526E /* FloatingWindow.swift */,
+				FA95757D2EA025B50072526E /* Info.plist */,
+			);
+			path = AssistantZ;
+			sourceTree = "<group>";
+		};
+		FA95754D2EA016BD0072526E /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				FA95754E2EA016BD0072526E /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		FA9575572EA016BE0072526E /* AssistantZTests */ = {
+			isa = PBXGroup;
+			children = (
+				FA9575582EA016BE0072526E /* AssistantZTests.swift */,
+			);
+			path = AssistantZTests;
+			sourceTree = "<group>";
+		};
+		FA9575612EA016BE0072526E /* AssistantZUITests */ = {
+			isa = PBXGroup;
+			children = (
+				FA9575622EA016BE0072526E /* AssistantZUITests.swift */,
+				FA9575642EA016BE0072526E /* AssistantZUITestsLaunchTests.swift */,
+			);
+			path = AssistantZUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FA9575422EA016BC0072526E /* AssistantZ */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA9575682EA016BE0072526E /* Build configuration list for PBXNativeTarget "AssistantZ" */;
+			buildPhases = (
+				FA95753F2EA016BC0072526E /* Sources */,
+				FA9575402EA016BC0072526E /* Frameworks */,
+				FA9575412EA016BC0072526E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AssistantZ;
+			productName = AssistantZ;
+			productReference = FA9575432EA016BC0072526E /* AssistantZ.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FA9575532EA016BE0072526E /* AssistantZTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA95756B2EA016BE0072526E /* Build configuration list for PBXNativeTarget "AssistantZTests" */;
+			buildPhases = (
+				FA9575502EA016BE0072526E /* Sources */,
+				FA9575512EA016BE0072526E /* Frameworks */,
+				FA9575522EA016BE0072526E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FA9575562EA016BE0072526E /* PBXTargetDependency */,
+			);
+			name = AssistantZTests;
+			productName = AssistantZTests;
+			productReference = FA9575542EA016BE0072526E /* AssistantZTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FA95755D2EA016BE0072526E /* AssistantZUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA95756E2EA016BE0072526E /* Build configuration list for PBXNativeTarget "AssistantZUITests" */;
+			buildPhases = (
+				FA95755A2EA016BE0072526E /* Sources */,
+				FA95755B2EA016BE0072526E /* Frameworks */,
+				FA95755C2EA016BE0072526E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FA9575602EA016BE0072526E /* PBXTargetDependency */,
+			);
+			name = AssistantZUITests;
+			productName = AssistantZUITests;
+			productReference = FA95755E2EA016BE0072526E /* AssistantZUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FA95753B2EA016BC0072526E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					FA9575422EA016BC0072526E = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					FA9575532EA016BE0072526E = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = FA9575422EA016BC0072526E;
+					};
+					FA95755D2EA016BE0072526E = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = FA9575422EA016BC0072526E;
+					};
+				};
+			};
+			buildConfigurationList = FA95753E2EA016BC0072526E /* Build configuration list for PBXProject "AssistantZ" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FA95753A2EA016BC0072526E;
+			productRefGroup = FA9575442EA016BC0072526E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FA9575422EA016BC0072526E /* AssistantZ */,
+				FA9575532EA016BE0072526E /* AssistantZTests */,
+				FA95755D2EA016BE0072526E /* AssistantZUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FA9575412EA016BC0072526E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA95754F2EA016BD0072526E /* Preview Assets.xcassets in Resources */,
+				FA95754B2EA016BD0072526E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA9575522EA016BE0072526E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA95755C2EA016BE0072526E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FA95753F2EA016BC0072526E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA9575492EA016BC0072526E /* ContentView.swift in Sources */,
+				FA9575472EA016BC0072526E /* AssistantZApp.swift in Sources */,
+				FA9575782EA01B930072526E /* FloatingWindow.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA9575502EA016BE0072526E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA9575592EA016BE0072526E /* AssistantZTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA95755A2EA016BE0072526E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA9575652EA016BE0072526E /* AssistantZUITestsLaunchTests.swift in Sources */,
+				FA9575632EA016BE0072526E /* AssistantZUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FA9575562EA016BE0072526E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA9575422EA016BC0072526E /* AssistantZ */;
+			targetProxy = FA9575552EA016BE0072526E /* PBXContainerItemProxy */;
+		};
+		FA9575602EA016BE0072526E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA9575422EA016BC0072526E /* AssistantZ */;
+			targetProxy = FA95755F2EA016BE0072526E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FA9575662EA016BE0072526E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FA9575672EA016BE0072526E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		FA9575692EA016BE0072526E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AssistantZ/AssistantZ.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"AssistantZ/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_FILE[sdk=*]" = AssistantZ/Info.plist;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = zenmode.AssistantZ;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FA95756A2EA016BE0072526E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AssistantZ/AssistantZ.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"AssistantZ/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_FILE[sdk=*]" = AssistantZ/Info.plist;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = zenmode.AssistantZ;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FA95756C2EA016BE0072526E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = zenmode.AssistantZTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AssistantZ.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AssistantZ";
+			};
+			name = Debug;
+		};
+		FA95756D2EA016BE0072526E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = zenmode.AssistantZTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AssistantZ.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AssistantZ";
+			};
+			name = Release;
+		};
+		FA95756F2EA016BE0072526E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = zenmode.AssistantZUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AssistantZ;
+			};
+			name = Debug;
+		};
+		FA9575702EA016BE0072526E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = zenmode.AssistantZUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AssistantZ;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FA95753E2EA016BC0072526E /* Build configuration list for PBXProject "AssistantZ" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA9575662EA016BE0072526E /* Debug */,
+				FA9575672EA016BE0072526E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA9575682EA016BE0072526E /* Build configuration list for PBXNativeTarget "AssistantZ" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA9575692EA016BE0072526E /* Debug */,
+				FA95756A2EA016BE0072526E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA95756B2EA016BE0072526E /* Build configuration list for PBXNativeTarget "AssistantZTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA95756C2EA016BE0072526E /* Debug */,
+				FA95756D2EA016BE0072526E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA95756E2EA016BE0072526E /* Build configuration list for PBXNativeTarget "AssistantZUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA95756F2EA016BE0072526E /* Debug */,
+				FA9575702EA016BE0072526E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FA95753B2EA016BC0072526E /* Project object */;
+}
