@@ -1,6 +1,6 @@
 # Assistant Z
 
-macOS floating voice assistant. Speak to open or quit apps from a always-on-top panel.
+macOS floating voice assistant. Speak to open or quit apps from an always-on-top panel.
 
 ## Features
 
